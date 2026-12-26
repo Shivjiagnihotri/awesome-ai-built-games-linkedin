@@ -40,15 +40,47 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 29 | Peter Yang | 3D Plane Simulator / UFO Defense | [https://petergyang.github.io/plane-simulator/](https://petergyang.github.io/plane-simulator/) |
 | 30 | Prahllad Roy | LAST STAND — Tactical Arena | [https://royprahllad3-glitch.github.io](https://royprahllad3-glitch.github.io) |
 | 31 | Sam Yap | Tofu Run | [https://tofu-run99.vercel.app](https://tofu-run99.vercel.app) |
+| 32 | Julio Reischoffer | BOLT Shield — AI Prompt Injection Playground | [https://paioleiro.github.io/prompt-injection-playground/](https://paioleiro.github.io/prompt-injection-playground/) |
+| 33 | Alexis Y | Drawoosh : dessine en l'air, on devine ! | [http://drawoosh.com/](http://drawoosh.com/) |
+| 34 | Koray Yildiz | Ferti’s World: a fertility science mini-game | [https://fertis-world.vercel.app/?lang=en](https://fertis-world.vercel.app/?lang=en) |
+| 35 | Eesha Lagadapati | Santa Through The City | [https://santa-through-the-city.vercel.app](https://santa-through-the-city.vercel.app) |
+| 36 | Weston Bergemann | Vigrid: The Road to Ragnarök — Norse Shoot-'em-Up | [https://playvigrid.com/](https://playvigrid.com/) |
+| 37 | Pedro Viegas | Dragonpunchedle: the daily fighting game character quiz | [https://dragonpunchedle.onrender.com/](https://dragonpunchedle.onrender.com/) |
+| 38 | Tiffaine Penaud | Pick'n Craft | [https://pickncraft.com/](https://pickncraft.com/) |
+| 39 | Pacmarsan | The Hollow District | [https://the-hollow-district-site.vercel.app/](https://the-hollow-district-site.vercel.app/) |
+| 40 | Christoph Spinger | Tiny G | [https://xrchris.com/TinyG/](https://xrchris.com/TinyG/) |
+| 41 | V0dev | Memory Rush Game | [https://memory-rush-game.vercel.app](https://memory-rush-game.vercel.app) |
+| 42 | Raghav Naganathan | Queen Quest Challenge | [https://queens-game.lovable.app/](https://queens-game.lovable.app/) |
+| 43 | Spandita Das Sarma | Pixel Slither Game (Nokia Snake) | [https://nokia-snake-game.lovable.app/](https://nokia-snake-game.lovable.app/) |
+| 44 | Neville Clemens | Operation Adventures | [https://operation-adventures.lovable.app/](https://operation-adventures.lovable.app/) |
+| 45 | Stytch | Chatagotchi - Virtual Pet Game | [https://chatagotchi.app/](https://chatagotchi.app/) |
+| 46 | Umang Thakkar | Snake — Single File | [https://umang00.github.io/snake-game/](https://umang00.github.io/snake-game/) |
+| 47 | ChatGPT For Education | Boehlert's History Arcade · AP World History: Modern | [https://genuine-pony-486654.netlify.app/#home](https://genuine-pony-486654.netlify.app/#home) |
+| 48 | Yash Thakur27 | Echo Maze: a sonar maze game | [https://echo-maze-five.vercel.app/](https://echo-maze-five.vercel.app/) |
+| 49 | Kiliancgs | Unusual Plague | [https://unusual-plague.vercel.app/](https://unusual-plague.vercel.app/) |
+| 50 | Sooraj Chakravarthy | Candy Vault ✦ Snowy Rooftop Vault | [https://candy-vault-kappa.vercel.app/](https://candy-vault-kappa.vercel.app/) |
+| 51 | Pranavnandach | Trillion: a seven-question trivia game with endless sets | [https://playtrillion.vercel.app/](https://playtrillion.vercel.app/) |
+| 52 | 0scartong | GTA Singapore | [https://gtasg.vercel.app/](https://gtasg.vercel.app/) |
+| 53 | Markuno | Rootsea | [https://rootsea.vercel.app/](https://rootsea.vercel.app/) |
+| 54 | Bose Arnab | Ludo · Arnab Bose | [https://hirak99.github.io/ludo/](https://hirak99.github.io/ludo/) |
+| 55 | Linus Konetschnig | The Boy Who Spoke to the Shadows | [https://linuskon.github.io/the-boy-who-spoke-to-the-shadows/](https://linuskon.github.io/the-boy-who-spoke-to-the-shadows/) |
+| 56 | Farhan Beg | The Diary | [https://tomriddlediary.online/](https://tomriddlediary.online/) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
 
 1. A daily GitHub Actions workflow runs [`scripts/update_games.py`](scripts/update_games.py).
-2. The script queries search APIs for publicly indexed LinkedIn posts sharing AI-built browser games.
+2. The script queries search engines via the keyless `ddgs` package (with Google News RSS fallback) for publicly indexed LinkedIn posts sharing AI-built browser games.
 3. Extracted URLs are resolved (including `lnkd.in` shortlinks), filtered against non-game domains, health-checked via HTTP `HEAD`/`GET`, and deduplicated against [`data/games.json`](data/games.json).
-4. Verified entries are appended to `data/games.json` and the table above is deterministically regenerated.
+4. Verified entries are appended to [`data/games.json`](data/games.json) and the table above is deterministically regenerated.
 
 ## Contributing
 
-Found another AI-built game shared on LinkedIn? Feel free to open a Pull Request with the **Creator Name**, **Game Title**, and **Live Playable URL** (or add an entry to `data/games.json` and run `python scripts/update_games.py --render-only`).
+Found another AI-built game shared on LinkedIn? Feel free to open a Pull Request with the **Creator Name**, **Game Title**, and **Live Playable URL** (or add an entry to [`data/games.json`](data/games.json) and run `python scripts/update_games.py --render-only`).
+
+### Corrections & Credit Claims
+
+Because creator names and game titles are extracted automatically from indexed posts, errors can happen (such as a missing, incomplete, or misattributed creator name).
+
+- If you built one of the listed games and want to **claim credit**, **update your name/game title**, or **fix/remove a link**, please **open a Pull Request** with the correction.
+- In your **PR description**, include **additional details for verification**—such as a link to the original LinkedIn post, your LinkedIn profile URL, or any other proof of authorship—so we can verify and merge your update quickly.

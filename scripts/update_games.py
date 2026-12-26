@@ -102,7 +102,42 @@ BLOCKED_DOMAINS = {
     "vercel.com",
     "netlify.com",
     "render.com",
+    "luma.com",
+    "postimg.cc",
+    "creativecommons.org",
+    "stripe.com",
+    "microsoft.com",
+    "claude.com",
+    "v0.app",
+    "huggingface.co",
+    "cron-job.org",
+    "roblox.com",
+    "even3.com.br",
+    "aakashg.com",
 }
+
+GAME_SIGNAL_KEYWORDS = (
+    "game",
+    "play",
+    "arcade",
+    "puzzle",
+    "quiz",
+    "chess",
+    "snake",
+    "ludo",
+    "shooter",
+    "trivia",
+    "maze",
+    "quest",
+    "plague",
+    "craft",
+    "sim",
+    "rpg",
+    "roguelike",
+    "tetris",
+    "wordle",
+    "dle",
+)
 
 PREFERRED_GAME_HOST_SUFFIXES = (
     ".vercel.app",
@@ -380,6 +415,8 @@ def fetch_page_title(url: str, session: requests.Session, timeout: int = 8) -> s
         resp = session.get(url, allow_redirects=True, timeout=timeout)
         if resp.status_code >= 400 or "text/html" not in resp.headers.get("Content-Type", "").lower():
             return ""
+        if resp.encoding and resp.encoding.lower() == "iso-8859-1":
+            resp.encoding = resp.apparent_encoding or "utf-8"
         soup = BeautifulSoup(resp.text[:100_000], "html.parser")
         og_title = soup.find("meta", attrs={"property": "og:title"})
         if og_title and og_title.get("content"):
@@ -655,13 +692,19 @@ def discover_and_add_games(
                     continue
 
                 creator = extract_creator_name(post_title, post_url)
-                game_title = infer_game_title(final_url, post_title, snippet, session)
+                game_title = infer_game_title(norm_final, post_title, snippet, session)
+
+                if not is_preferred_game_host(norm_final):
+                    combined_signal = f"{norm_final} {game_title}".lower()
+                    if not any(kw in combined_signal for kw in GAME_SIGNAL_KEYWORDS):
+                        logger.debug("Skipping non-game link %s (%s)", norm_final, game_title)
+                        continue
 
                 new_entry = {
                     "id": next_id,
                     "creator": creator,
                     "game": game_title,
-                    "url": final_url,
+                    "url": norm_final,
                     "source_post_url": post_url,
                     "date_added": today,
                 }
@@ -670,7 +713,7 @@ def discover_and_add_games(
                     next_id,
                     creator,
                     game_title,
-                    final_url,
+                    norm_final,
                 )
                 if not dry_run:
                     games.append(new_entry)

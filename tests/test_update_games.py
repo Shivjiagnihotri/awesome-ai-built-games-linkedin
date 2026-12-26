@@ -68,7 +68,7 @@ class TestUpdateGames(unittest.TestCase):
 
     def test_idempotent_readme_render(self):
         games = update_games.load_games()
-        self.assertEqual(len(games), 31)
+        self.assertGreaterEqual(len(games), 31)
 
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp_readme = Path(tmpdir) / "README.md"
