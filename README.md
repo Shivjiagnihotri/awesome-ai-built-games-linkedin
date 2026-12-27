@@ -65,6 +65,29 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 54 | Bose Arnab | Ludo · Arnab Bose | [https://hirak99.github.io/ludo/](https://hirak99.github.io/ludo/) |
 | 55 | Linus Konetschnig | The Boy Who Spoke to the Shadows | [https://linuskon.github.io/the-boy-who-spoke-to-the-shadows/](https://linuskon.github.io/the-boy-who-spoke-to-the-shadows/) |
 | 56 | Farhan Beg | The Diary | [https://tomriddlediary.online/](https://tomriddlediary.online/) |
+| 57 | Jason Lovett | Vibe Games — Watch, play and publish indie games | [https://vibe-games.com](https://vibe-games.com) |
+| 58 | Jason Lovett | Download the latest indie games | [https://itch.io](https://itch.io) |
+| 59 | Vinay Sankar | Vinay Sankar // Game Developer & Technical Artist | [https://final-portfolio-xi-topaz.vercel.app](https://final-portfolio-xi-topaz.vercel.app) |
+| 60 | Lucas Alberto Calvo | Peter el de los helados by PeladoDev | [https://peladodev.itch.io/peter-el-de-los-helados](https://peladodev.itch.io/peter-el-de-los-helados) |
+| 61 | Claudiabechstein | Weihnachts-Esstisch-Überlebens-Generator \| Claudia Bechstein | [https://weihnachts-notfall-kit.netlify.app](https://weihnachts-notfall-kit.netlify.app) |
+| 62 | Calvinhollywood | Happy Xmas – Das Making-of von Calvin Hollywood | [https://weihnachtstrailer.netlify.app](https://weihnachtstrailer.netlify.app) |
+| 63 | Fmazzone | Corporatese Azure | [https://corporatese-azure.vercel.app](https://corporatese-azure.vercel.app) |
+| 64 | Mojang Minecraft Dev Hub | Mojang Minecraft Dev Hub - Game AI — pathfinding, decisio — AI Music | [https://denvermobileappdeveloper.com/music/mojang-minecraft-dev-hub-game-ai-pathfinding-decisio](https://denvermobileappdeveloper.com/music/mojang-minecraft-dev-hub-game-ai-pathfinding-decisio) |
+| 65 | Kevinschuchard | ClapBack · Rap. Vote. Fight. | [https://clapback-beta.netlify.app](https://clapback-beta.netlify.app) |
+| 66 | Pedrozavitoski | Escolha um caso | [https://mystery-narrative-game.onrender.com](https://mystery-narrative-game.onrender.com) |
+| 67 | Shivraj G | Porfolio Of Sigit Wa — Interactive 3D Portfolio | [https://sigit-wa-portfolio.pages.dev](https://sigit-wa-portfolio.pages.dev) |
+| 68 | Fabiopsh | CineLog — Il mio diario cinematografico | [https://cinelog-luca.netlify.app](https://cinelog-luca.netlify.app) |
+| 69 | Activity 1aiy | Intro to Playlab and AI Agency, Wed, Dec 9, 2026, 6:00 PM \| Meetup | [https://meetup.com/edtechseattle/events/317559312](https://meetup.com/edtechseattle/events/317559312) |
+| 70 | Haqeeq Ahmed | Sign in · Ledger | [https://mycoinbuddy.lovable.app/auth](https://mycoinbuddy.lovable.app/auth) |
+| 71 | Abishal P | Key Extraction 3D — Full Story Edition | [https://abishal-afk.github.io/Key-Extraction-Game/3D-tactical](https://abishal-afk.github.io/Key-Extraction-Game/3D-tactical) |
+| 72 | Clara Gesierich | DeFM: Learning Foundation Representations from Depth for Robotics | [https://de-fm.github.io](https://de-fm.github.io) |
+| 73 | Evebh | ETIS - EcoSci Game Jam 2026 | [https://itch.io/jam/etis-ecosci26](https://itch.io/jam/etis-ecosci26) |
+| 74 | Livia Théberge | Etain9431 | [https://etain9431.itch.io/fair-game](https://etain9431.itch.io/fair-game) |
+| 75 | Theprofessionalamateur | Genchanted by Steve Castellotti | [https://castellotti.itch.io/genchanted](https://castellotti.itch.io/genchanted) |
+| 76 | David Ventas Sanchez | MALL-EVOLENCE by mansoul | [https://mansoul.itch.io/mall-evolence](https://mansoul.itch.io/mall-evolence) |
+| 77 | Madhukoseke | Contribrick · Build more. Play more. | [https://madhukoseke.github.io/contribrick](https://madhukoseke.github.io/contribrick) |
+| 78 | Zacharytay | Fast-Paced Multiplayer: Sample Code and Live Demo - Gabriel Gambetta | [https://gabrielgambetta.com/client-side-prediction-live-demo.html](https://gabrielgambetta.com/client-side-prediction-live-demo.html) |
+| 79 | Vbsp | Dexerto | [https://dexerto.com/gaming/indie-devs-game-that-took-5-years-gets-cloned-by-chatgpt-in-30-minutes-for-4-62-3438770](https://dexerto.com/gaming/indie-devs-game-that-took-5-years-gets-cloned-by-chatgpt-in-30-minutes-for-4-62-3438770) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
