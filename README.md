@@ -88,6 +88,16 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 77 | Madhukoseke | Contribrick · Build more. Play more. | [https://madhukoseke.github.io/contribrick](https://madhukoseke.github.io/contribrick) |
 | 78 | Zacharytay | Fast-Paced Multiplayer: Sample Code and Live Demo - Gabriel Gambetta | [https://gabrielgambetta.com/client-side-prediction-live-demo.html](https://gabrielgambetta.com/client-side-prediction-live-demo.html) |
 | 79 | Vbsp | Dexerto | [https://dexerto.com/gaming/indie-devs-game-that-took-5-years-gets-cloned-by-chatgpt-in-30-minutes-for-4-62-3438770](https://dexerto.com/gaming/indie-devs-game-that-took-5-years-gets-cloned-by-chatgpt-in-30-minutes-for-4-62-3438770) |
+| 80 | Guidorosso | Luce Siderum \| Free Space Trading & Exploration Game (Alpha) | [https://luce-siderum.vercel.app](https://luce-siderum.vercel.app) |
+| 81 | Raymondcomvalius | Duncan Comvalius \| Portfolio | [https://duncanc.netlify.app](https://duncanc.netlify.app) |
+| 82 | Blazejdawid | QuizRod · One quiz, the whole family | [https://quizrod.onrender.com](https://quizrod.onrender.com) |
+| 83 | Elshan Aleskerov | Galley Slave Simulator | [https://galleyslavesimulator-1.onrender.com](https://galleyslavesimulator-1.onrender.com) |
+| 84 | Saberin | Squirrel Run | [https://squirrel-run-6ms.pages.dev](https://squirrel-run-6ms.pages.dev) |
+| 85 | Harshalkarvande | One moment, please... | [https://naavik.co/digest/why-good-job-games-skipped-hybridcasual](https://naavik.co/digest/why-good-job-games-skipped-hybridcasual) |
+| 86 | Amandakatmartins | Reindeer’s Revenge — the White Elephant card game | [https://reindeers-revenge.lovable.app](https://reindeers-revenge.lovable.app) |
+| 87 | Camilopestana | Storm Run | [https://starknightt.github.io/storm-run](https://starknightt.github.io/storm-run) |
+| 88 | Merlin Chaix | Merlin Chaix - Game Designer | [https://mechaix.github.io/portofolio](https://mechaix.github.io/portofolio) |
+| 89 | Tiffaine Penaud | Goodnight, Operator by Kowareta | [https://kowareta7.itch.io/goodnight-operator](https://kowareta7.itch.io/goodnight-operator) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
