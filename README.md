@@ -98,6 +98,19 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 87 | Camilopestana | Storm Run | [https://starknightt.github.io/storm-run](https://starknightt.github.io/storm-run) |
 | 88 | Merlin Chaix | Merlin Chaix - Game Designer | [https://mechaix.github.io/portofolio](https://mechaix.github.io/portofolio) |
 | 89 | Tiffaine Penaud | Goodnight, Operator by Kowareta | [https://kowareta7.itch.io/goodnight-operator](https://kowareta7.itch.io/goodnight-operator) |
+| 90 | Hamzakhalid431 | Play Free Online Games and Make Your Own \| Astrocade | [https://astrocade.com](https://astrocade.com) |
+| 91 | Nika Faynberg | Это карбыш. Тебе кабзда | [https://karbysh.kbzd.workers.dev](https://karbysh.kbzd.workers.dev) |
+| 92 | Momchil Kolev | Recover a GitHub Actions secret value safely | [https://p-dim-popov.github.io/recover-secrets](https://p-dim-popov.github.io/recover-secrets) |
+| 93 | Shiban Banerjee | Free Online Sailing Simulator & Game \| VibeSail | [https://vibesail.com](https://vibesail.com) |
+| 94 | Artem Basnev | context-optimizer — cut what Claude Code sessions cost | [https://egorfedorov.github.io/claude-context-optimizer](https://egorfedorov.github.io/claude-context-optimizer) |
+| 95 | Harshsage | EVACUATION 15 | [https://evacuation15.vercel.app](https://evacuation15.vercel.app) |
+| 96 | Muhammad Zahrandika Wibisono | Ring Satu: Sopir Pejabat — Game Mengemudi 3D Jakarta | [https://ring-satu.vercel.app](https://ring-satu.vercel.app) |
+| 97 | Clara Cahours De Virgile | Clara Cahours de Virgile - Game Designer \| Portfolio | [https://claracahours.vercel.app](https://claracahours.vercel.app) |
+| 98 | Alexey Chicherov | Marketing a new mobile game: Where should studios start? | [https://pocketgamer.biz/marketing-a-new-mobile-game-where-should-studios-start](https://pocketgamer.biz/marketing-a-new-mobile-game-where-should-studios-start) |
+| 99 | Manishkumarsoft | Dungeon Director by ManishGameDev | [https://manishgamedev.itch.io/dungeondirector](https://manishgamedev.itch.io/dungeondirector) |
+| 100 | Azman Taufik | Konvoi Malam · I don't play games. So I built one for Christmas. | [https://dewatagiri.github.io/games/konvoi-malam](https://dewatagiri.github.io/games/konvoi-malam) |
+| 101 | Antoine Gamache | COLD FROM THE DRIVING NORTH WINDS by Zelora03 | [https://zelora03.itch.io/northwinds](https://zelora03.itch.io/northwinds) |
+| 102 | Unknown Creator | TypingBeats - Revolutionary Typing Education Game | [https://typing-beats.vercel.app](https://typing-beats.vercel.app) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
