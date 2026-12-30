@@ -111,6 +111,21 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 100 | Azman Taufik | Konvoi Malam · I don't play games. So I built one for Christmas. | [https://dewatagiri.github.io/games/konvoi-malam](https://dewatagiri.github.io/games/konvoi-malam) |
 | 101 | Antoine Gamache | COLD FROM THE DRIVING NORTH WINDS by Zelora03 | [https://zelora03.itch.io/northwinds](https://zelora03.itch.io/northwinds) |
 | 102 | Unknown Creator | TypingBeats - Revolutionary Typing Education Game | [https://typing-beats.vercel.app](https://typing-beats.vercel.app) |
+| 103 | Broblocodex | RoStudio — Build Roblox games from a description | [https://rostud.io/home](https://rostud.io/home) |
+| 104 | Natepacyga | GUNSLINGER — Crystal Vigil | [https://gunslinger.play.multiplayeragent.com](https://gunslinger.play.multiplayeragent.com) |
+| 105 | Paloma Delacroix | Paloma Delacroix — Portfolio | [https://palomanuel.netlify.app](https://palomanuel.netlify.app) |
+| 106 | Sarun Udomkul | อุดรศึกษา Jump — เกมกระโดดไม้บรรทัดและดินสอ | [https://uds-jump-game.netlify.app](https://uds-jump-game.netlify.app) |
+| 107 | Rahul3rj | Xplode | [https://xplode-kappa.vercel.app/store](https://xplode-kappa.vercel.app/store) |
+| 108 | Thebeatshredder | SHREDYARD | [https://shredyard.fly.dev](https://shredyard.fly.dev) |
+| 109 | Axcenity Studios | Mcran fighting game by mcran127 | [https://mcran127.itch.io/mcran-fighting-game](https://mcran127.itch.io/mcran-fighting-game) |
+| 110 | Kunal Singh Dhakad | Kitchen Kings: 3D pickleball in your browser | [https://kitchen-kings.onrender.com](https://kitchen-kings.onrender.com) |
+| 111 | Zach Cochran | Touchline — Film room | [https://skill-corner-film-chatbot.onrender.com?sport=basketball](https://skill-corner-film-chatbot.onrender.com?sport=basketball) |
+| 112 | Jsingh06 | Worldscale — Real-Earth Hex Strategy | [https://worldscale-iota.vercel.app](https://worldscale-iota.vercel.app) |
+| 113 | Rebekah Galligan | Off the Court | [https://offcourt-event-studio.lovable.app](https://offcourt-event-studio.lovable.app) |
+| 114 | Coachmarlinepaul | Sprout Pal: play now | [https://sprout-pal-garden-game.lovable.app](https://sprout-pal-garden-game.lovable.app) |
+| 115 | Menachemlev | Framely60 – Text-to-Game | [https://framely60.com](https://framely60.com) |
+| 116 | Rushik Ghuntala | Hyperrealistic 3D Flappy Bird | [https://hyperrealistic-3d-flappy-bird.vercel.app](https://hyperrealistic-3d-flappy-bird.vercel.app) |
+| 117 | Gaganjotsingh999 | Phantom Wheel | [https://gaganshera.github.io/phantom-wheel](https://gaganshera.github.io/phantom-wheel) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
