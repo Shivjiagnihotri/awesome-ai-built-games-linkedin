@@ -126,6 +126,14 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 115 | Menachemlev | Framely60 – Text-to-Game | [https://framely60.com](https://framely60.com) |
 | 116 | Rushik Ghuntala | Hyperrealistic 3D Flappy Bird | [https://hyperrealistic-3d-flappy-bird.vercel.app](https://hyperrealistic-3d-flappy-bird.vercel.app) |
 | 117 | Gaganjotsingh999 | Phantom Wheel | [https://gaganshera.github.io/phantom-wheel](https://gaganshera.github.io/phantom-wheel) |
+| 118 | Michael Kokot | Wilde Welten · Fünf Welten aus kleinen Dingen | [https://wilde-welten-spielen.idelfix.chatgpt.site](https://wilde-welten-spielen.idelfix.chatgpt.site) |
+| 119 | Jasontownesfrench | Ecstatica 20% off \| GOG.COM | [https://gog.com/en/game/ecstatica](https://gog.com/en/game/ecstatica) |
+| 120 | Punit Sinha | Reporting Time - Office War - Play Free Online | [https://sbtwork.fun/play/officewar](https://sbtwork.fun/play/officewar) |
+| 121 | Nehanand | Supply Chain Master | [https://supply-chain-master.onrender.com](https://supply-chain-master.onrender.com) |
+| 122 | Pedro Viegas | Holotype | [https://holotype.onrender.com](https://holotype.onrender.com) |
+| 123 | Marianom985 | Today's Line (今日の一言): a daily Japanese listening game | [https://wakatta.app/daily-japanese-listening](https://wakatta.app/daily-japanese-listening) |
+| 124 | Remifabre | MicroDuckventure | [https://remifabre-microduckventure.static.hf.space](https://remifabre-microduckventure.static.hf.space) |
+| 125 | Unknown Creator | Trick or Clawd | [https://trick-or-clawd.claudepages.dev](https://trick-or-clawd.claudepages.dev) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
