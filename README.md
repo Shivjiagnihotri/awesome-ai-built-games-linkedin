@@ -134,6 +134,17 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 123 | Marianom985 | Today's Line (今日の一言): a daily Japanese listening game | [https://wakatta.app/daily-japanese-listening](https://wakatta.app/daily-japanese-listening) |
 | 124 | Remifabre | MicroDuckventure | [https://remifabre-microduckventure.static.hf.space](https://remifabre-microduckventure.static.hf.space) |
 | 125 | Unknown Creator | Trick or Clawd | [https://trick-or-clawd.claudepages.dev](https://trick-or-clawd.claudepages.dev) |
+| 126 | Dannylimanseta | Ship Happens | [https://angry-tacoz.github.io/ship-game](https://angry-tacoz.github.io/ship-game) |
+| 127 | Malik Muzammil Arman | Alto Racer: an endless driving game set in Karachi | [https://altoracer.vercel.app](https://altoracer.vercel.app) |
+| 128 | João Fantin | Plantão da Sexta-Feira 13 | [https://plantaosexta.netlify.app](https://plantaosexta.netlify.app) |
+| 129 | Ayan Mehta | Who should lead an AI team? | [https://6b1f128ece2f52a3ba910759--kaleidoscopic-hotteok-a0d921.netlify.app](https://6b1f128ece2f52a3ba910759--kaleidoscopic-hotteok-a0d921.netlify.app) |
+| 130 | Gregboone | Boone's Arcade | [https://boonesarcade.com](https://boonesarcade.com) |
+| 131 | Cadecollinson64 | Mustache Protocol and the 1,075 Games Named “Protocol” \| The Protocol Census | [https://omegaramyun.github.io/protocol-tracker/writeup.html](https://omegaramyun.github.io/protocol-tracker/writeup.html) |
+| 132 | L Cinti | Ashes of Bronze: The Iron Dawn by lhackyup | [https://lhackyup.itch.io/ashes-of-bronze](https://lhackyup.itch.io/ashes-of-bronze) |
+| 133 | Thorvaldboe | Tenfold Chess — Every game begins differently | [https://thorvaldboe.github.io/TenfoldChess](https://thorvaldboe.github.io/TenfoldChess) |
+| 134 | Santiago Cortiña | The Last Process DEMO by DuckLoopStudios | [https://duckloopstudios.itch.io/the-last-process-demo](https://duckloopstudios.itch.io/the-last-process-demo) |
+| 135 | Adam Prusinowski | LOADBREAK by Piotr Muzinski | [https://piotr-muzinski.itch.io/loadbreak](https://piotr-muzinski.itch.io/loadbreak) |
+| 136 | Kenneth Bingham | Vault Shift \| Ken's Games | [https://playbutterflyfx.com/vault-shift](https://playbutterflyfx.com/vault-shift) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
