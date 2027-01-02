@@ -145,6 +145,18 @@ A curated list of playable browser games built with AI tools (Claude, Cursor, v0
 | 134 | Santiago Cortiña | The Last Process DEMO by DuckLoopStudios | [https://duckloopstudios.itch.io/the-last-process-demo](https://duckloopstudios.itch.io/the-last-process-demo) |
 | 135 | Adam Prusinowski | LOADBREAK by Piotr Muzinski | [https://piotr-muzinski.itch.io/loadbreak](https://piotr-muzinski.itch.io/loadbreak) |
 | 136 | Kenneth Bingham | Vault Shift \| Ken's Games | [https://playbutterflyfx.com/vault-shift](https://playbutterflyfx.com/vault-shift) |
+| 137 | Ai Consult | UFO New Year | [https://ufo-new-year.web.app](https://ufo-new-year.web.app) |
+| 138 | Unknown Creator | Hoosier Simulator | [https://iu-sim.vercel.app](https://iu-sim.vercel.app) |
+| 139 | Alexnovosad | The Three Nutsketeers | [https://nutty.fly.dev](https://nutty.fly.dev) |
+| 140 | Jakeparkergames | Games Jobs and Career Resources \| ASGC | [https://home.asgc.gg](https://home.asgc.gg) |
+| 141 | Ryanfelberbaum | Dreamcraftaudio | [https://dreamcraftaudio.com/metasound-weapon-mixer](https://dreamcraftaudio.com/metasound-weapon-mixer) |
+| 142 | Stefan Miani Kleeb | Männedorf Drift | [https://drift.maennedorf.workers.dev](https://drift.maennedorf.workers.dev) |
+| 143 | Unknown Creator | OPERATORS — A Tactical Fighter on Lenny's Podcast | [https://operators--andreyyesipov.replit.app](https://operators--andreyyesipov.replit.app) |
+| 144 | Zeel Kheni | Every Lamp Left On | [https://zeelkheni.github.io/every-lamp-left-on](https://zeelkheni.github.io/every-lamp-left-on) |
+| 145 | Mamadi Kaloka | Souffle d'Or by africagame | [https://africagame.itch.io/souffle-dor](https://africagame.itch.io/souffle-dor) |
+| 146 | Baptiste Lassalle | Azurkay - itch.io | [https://azurkay.itch.io](https://azurkay.itch.io) |
+| 147 | Starfield Labs | Starfieldlabs | [https://starfieldlabs.ai/ai-tutorials/browser-game-coding-agent-playwright](https://starfieldlabs.ai/ai-tutorials/browser-game-coding-agent-playwright) |
+| 148 | Muhammad Raza Khan | Saltline | [https://blue-lock-game.vercel.app](https://blue-lock-game.vercel.app) |
 <!-- GAMES_TABLE_END -->
 
 ## How It Works
